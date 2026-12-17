@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="230" viewBox="0 0 1000 230">
+<defs>
+<clipPath id="moldura"><rect width="1000" height="230" rx="14"/></clipPath>
+<radialGradient id="brilho"><stop offset="0" stop-color="#6E32C8" stop-opacity="0.4"/><stop offset="1" stop-color="#6E32C8" stop-opacity="0"/></radialGradient>
+</defs>
+<g clip-path="url(#moldura)"><rect width="1000" height="230" fill="#0B0714"/><circle cx="1000" cy="0" r="260" fill="url(#brilho)"/></g>
+<rect x="0.5" y="0.5" width="999" height="229" rx="14" fill="none" stroke="#2B2242"/>
+<rect x="42.0" y="39.0" width="8" height="8" fill="#FDB927" transform="rotate(45 46.0 43.0)"/>
+<text x="64.0" y="50.0" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" fill="#FDB927" font-weight="700" letter-spacing="1.5">AGORA</text>
+<text x="214.0" y="50.0" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="16" fill="#E6E0F5">Estudando e buscando estágio em desenvolvimento de software</text>
+<rect x="42.0" y="75.0" width="8" height="8" fill="#C4A2FF" transform="rotate(45 46.0 79.0)"/>
+<text x="64.0" y="86.0" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" fill="#C4A2FF" font-weight="700" letter-spacing="1.5">CURSO</text>
+<text x="214.0" y="86.0" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="16" fill="#E6E0F5">Engenharia de Computação · Instituto Mauá de Tecnologia · 6º semestre</text>
+<rect x="42.0" y="111.0" width="8" height="8" fill="#E3D7FF" transform="rotate(45 46.0 115.0)"/>
+<text x="64.0" y="122.0" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" fill="#E3D7FF" font-weight="700" letter-spacing="1.5">FORMATURA</text>
+<text x="214.0" y="122.0" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="16" fill="#E6E0F5">Prevista para dezembro de 2028</text>
+<rect x="42.0" y="147.0" width="8" height="8" fill="#9B6BFF" transform="rotate(45 46.0 151.0)"/>
+<text x="64.0" y="158.0" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" fill="#9B6BFF" font-weight="700" letter-spacing="1.5">INTERESSE</text>
+<text x="214.0" y="158.0" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="16" fill="#E6E0F5">Desenvolvimento full-stack e tecnologia aplicada ao esporte</text>
+<rect x="42.0" y="183.0" width="8" height="8" fill="#F7D774" transform="rotate(45 46.0 187.0)"/>
+<text x="64.0" y="194.0" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" fill="#F7D774" font-weight="700" letter-spacing="1.5">IDIOMAS</text>
+<text x="214.0" y="194.0" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="16" fill="#E6E0F5">Português nativo · Inglês avançado</text>
+</svg>

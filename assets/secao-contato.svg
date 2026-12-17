@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="56" viewBox="0 0 1000 56">
+<defs>
+<clipPath id="moldura"><rect width="1000" height="56" rx="14"/></clipPath>
+<radialGradient id="brilho"><stop offset="0" stop-color="#6E32C8" stop-opacity="0.4"/><stop offset="1" stop-color="#6E32C8" stop-opacity="0"/></radialGradient>
+</defs>
+<g clip-path="url(#moldura)"><rect width="1000" height="56" fill="#0B0714"/><circle cx="1000" cy="0" r="260" fill="url(#brilho)"/></g>
+<rect x="0.5" y="0.5" width="999" height="55" rx="14" fill="none" stroke="#2B2242"/>
+<rect x="18" y="16" width="3" height="24" rx="1.5" fill="#FDB927"/>
+<text x="36" y="35" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="17"><tspan fill="#F6F2FF">vinicius</tspan><tspan fill="#A39BB8">.</tspan><tspan fill="#C4A2FF">contato</tspan><tspan fill="#A39BB8">()</tspan></text>
+<text x="976.0" y="34.0" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" fill="#7E7499" text-anchor="end">// aberto a estágio</text>
+</svg>
