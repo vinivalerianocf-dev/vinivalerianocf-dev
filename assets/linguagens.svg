@@ -11,17 +11,17 @@
 <text x="40" y="46" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#F6F2FF">Linguagens nos meus repositórios</text>
 <text x="960" y="46" text-anchor="end" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#A39BB8">atualizado em 17/12/2026</text>
 <clipPath id="barra"><rect x="40" y="66" width="920" height="14" rx="7"/></clipPath>
-<g clip-path="url(#barra)"><rect x="40.0" y="66" width="553.5" height="14" fill="#FDB927"/><rect x="593.0" y="66" width="272.0" height="14" fill="#9B6BFF"/><rect x="864.5" y="66" width="49.1" height="14" fill="#E3D7FF"/><rect x="913.1" y="66" width="19.3" height="14" fill="#6E32C8"/><rect x="931.9" y="66" width="18.2" height="14" fill="#F7D774"/><rect x="949.6" y="66" width="10.9" height="14" fill="#8A7FA8"/></g>
+<g clip-path="url(#barra)"><rect x="40.0" y="66" width="530.4" height="14" fill="#FDB927"/><rect x="569.9" y="66" width="260.6" height="14" fill="#9B6BFF"/><rect x="830.0" y="66" width="47.0" height="14" fill="#E3D7FF"/><rect x="876.5" y="66" width="35.8" height="14" fill="#6E32C8"/><rect x="911.8" y="66" width="18.5" height="14" fill="#F7D774"/><rect x="929.8" y="66" width="30.7" height="14" fill="#8A7FA8"/></g>
 <circle cx="46.0" cy="113" r="6" fill="#FDB927"/>
-<text x="58.0" y="118" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="15" fill="#F6F2FF">Java <tspan fill="#A39BB8">60,1%</tspan></text>
+<text x="58.0" y="118" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="15" fill="#F6F2FF">Java <tspan fill="#A39BB8">57,6%</tspan></text>
 <circle cx="199.3" cy="113" r="6" fill="#9B6BFF"/>
-<text x="211.3" y="118" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="15" fill="#F6F2FF">Kotlin <tspan fill="#A39BB8">29,5%</tspan></text>
+<text x="211.3" y="118" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="15" fill="#F6F2FF">Kotlin <tspan fill="#A39BB8">28,3%</tspan></text>
 <circle cx="352.7" cy="113" r="6" fill="#E3D7FF"/>
-<text x="364.7" y="118" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="15" fill="#F6F2FF">Clojure <tspan fill="#A39BB8">5,3%</tspan></text>
+<text x="364.7" y="118" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="15" fill="#F6F2FF">Clojure <tspan fill="#A39BB8">5,1%</tspan></text>
 <circle cx="506.0" cy="113" r="6" fill="#6E32C8"/>
-<text x="518.0" y="118" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="15" fill="#F6F2FF">JavaScript <tspan fill="#A39BB8">2,0%</tspan></text>
+<text x="518.0" y="118" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="15" fill="#F6F2FF">Python <tspan fill="#A39BB8">3,8%</tspan></text>
 <circle cx="659.3" cy="113" r="6" fill="#F7D774"/>
-<text x="671.3" y="118" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="15" fill="#F6F2FF">CSS <tspan fill="#A39BB8">1,9%</tspan></text>
+<text x="671.3" y="118" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="15" fill="#F6F2FF">JavaScript <tspan fill="#A39BB8">2,0%</tspan></text>
 <circle cx="812.7" cy="113" r="6" fill="#8A7FA8"/>
-<text x="824.7" y="118" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="15" fill="#F6F2FF">HTML <tspan fill="#A39BB8">1,1%</tspan></text>
+<text x="824.7" y="118" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="15" fill="#F6F2FF">Outras <tspan fill="#A39BB8">3,3%</tspan></text>
 </svg>
