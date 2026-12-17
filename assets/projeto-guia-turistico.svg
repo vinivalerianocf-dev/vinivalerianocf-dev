@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="187" viewBox="0 0 480 187">
+<defs>
+<clipPath id="moldura"><rect width="480" height="187" rx="14"/></clipPath>
+<radialGradient id="brilho"><stop offset="0" stop-color="#6E32C8" stop-opacity="0.45"/><stop offset="1" stop-color="#6E32C8" stop-opacity="0"/></radialGradient>
+</defs>
+<g clip-path="url(#moldura)">
+<rect width="480" height="187" fill="#0B0714"/>
+<circle cx="480" cy="0" r="260" fill="url(#brilho)"/>
+</g>
+<rect x="0.5" y="0.5" width="479" height="186" rx="14" fill="none" stroke="#2B2242"/>
+<line x1="26" y1="26" x2="26" y2="161" stroke="#FDB927" stroke-width="3" stroke-linecap="round"/>
+<text x="46" y="50" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="21" font-weight="700" fill="#F6F2FF">Guia Turístico</text>
+<text x="46" y="74" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" fill="#C4A2FF">Projeto em grupo · LP1 (ECM251) · 2026</text>
+<text x="46" y="104" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="14.5" fill="#D9D1EE">Sistema cliente-servidor em Java com informações</text>
+<text x="46" y="125" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="14.5" fill="#D9D1EE">de viagem sobre dez capitais.</text>
+<circle cx="52" cy="158" r="6" fill="#b07219"/>
+<text x="64" y="163" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="14" fill="#A39BB8">Java</text>
+<rect x="114" y="147" width="106" height="22" rx="11" fill="none" stroke="#FDB927" stroke-opacity="0.55"/>
+<text x="122" y="162" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" fill="#FDB927">client-server</text>
+<rect x="227.7" y="147" width="44" height="22" rx="11" fill="none" stroke="#FDB927" stroke-opacity="0.55"/>
+<text x="235.7" y="162" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" fill="#FDB927">java</text>
+<rect x="279.3" y="147" width="50" height="22" rx="11" fill="none" stroke="#FDB927" stroke-opacity="0.55"/>
+<text x="287.3" y="162" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" fill="#FDB927">mysql</text>
+<rect x="337.8" y="147" width="64" height="22" rx="11" fill="none" stroke="#FDB927" stroke-opacity="0.55"/>
+<text x="345.8" y="162" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" fill="#FDB927">sockets</text>
+</svg>
