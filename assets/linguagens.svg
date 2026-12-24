@@ -6,7 +6,7 @@
 <g clip-path="url(#moldura)"><rect width="1000" height="140" fill="#0B0714"/><circle cx="1000" cy="0" r="260" fill="url(#brilho)"/></g>
 <rect x="0.5" y="0.5" width="999" height="139" rx="14" fill="none" stroke="#2B2242"/>
 <text x="40.0" y="42.0" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#FDB927" font-weight="700" letter-spacing="1.2">POR VOLUME DE CÓDIGO NOS PROJETOS EM DESTAQUE</text>
-<text x="960.0" y="42.0" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#A39BB8" text-anchor="end">atualizado em 23/12/2026</text>
+<text x="960.0" y="42.0" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#A39BB8" text-anchor="end">atualizado em 24/12/2026</text>
 <clipPath id="barra"><rect x="40" y="60" width="920" height="14" rx="7"/></clipPath>
 <g clip-path="url(#barra)"><rect x="40.0" y="60" width="553.5" height="14" fill="#FDB927"/><rect x="593.0" y="60" width="272.0" height="14" fill="#C4A2FF"/><rect x="864.5" y="60" width="49.1" height="14" fill="#E3D7FF"/><rect x="913.1" y="60" width="19.3" height="14" fill="#9B6BFF"/><rect x="931.9" y="60" width="18.2" height="14" fill="#F7D774"/><rect x="949.6" y="60" width="10.9" height="14" fill="#8A7FA8"/></g>
 <circle cx="46.0" cy="107" r="6" fill="#FDB927"/>
